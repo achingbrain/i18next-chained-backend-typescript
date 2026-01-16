@@ -1,0 +1,19 @@
+{
+  "name": "i18next-chained-backend-typescript",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "i18next": "^25.7.4",
+    "i18next-chained-backend": "^4.6.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
